@@ -20,7 +20,7 @@ logout.php     Destroys the session and redirects to login.php
 config.php     Database connection settings (XAMPP defaults: root / no password)
 database.sql   Creates the user_auth database, users table, and the test user
 style.css      Styling for the login and dashboard pages (bonus)
-demo video     [FILE NAME OF YOUR VIDEO, e.g. demo.mp4]
+demo.mov       Demo video: login error, successful login, dashboard, logout, session protection
 
 
 SETUP AND RUN
