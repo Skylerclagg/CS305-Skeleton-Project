@@ -63,4 +63,8 @@ SECURITY FEATURES
 
 REFLECTION
 ----------
-[Write a few sentences in your own words about what you learned or found challenging.]
+I've mostly used Flask and React Native before, so building a login system in
+plain PHP showed me how much those frameworks handle for you. I had to do every
+step myself: check the password hash, start the session, protect the dashboard
+and log the user out. The hardest part was remembering that session_start() has
+to run at the top of every page.
